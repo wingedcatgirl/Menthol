@@ -275,6 +275,7 @@ local files = {
         { name = "suitfocus" },
         { name = "drippy" },
         { name = "linguistic" },
+        { name = "eusless" },
         { name = "silly" },
     } },
     { name = "blinds", contents = {

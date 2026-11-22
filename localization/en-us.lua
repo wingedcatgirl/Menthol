@@ -28,6 +28,7 @@ return {
 			k_minty_ratio = "L + ratio!",
 			k_minty_bouyant = "Buoyant!",
 			k_minty_technically_applies_white_stake = "... {s:0.4}technically...",
+			k_minty_selections = "Selections",
 
 			--Option text
 			option_minty_flavor = "Flavor text",
@@ -47,6 +48,9 @@ return {
 			["b_minty_cobalt_cards"] = "Cobalt Cards",
 			["k_minty_everycard_packs"] = "Pack of Every Card",
 			["k_minty_mod_packs"] = "Mod Pack",
+
+			run_select_minty_eusless_culling = "Remove ranks",
+			run_select_minty_eusless_culling_random = "Random ranks",
 
 			--Misc junk
 			["k_minty_random_mod"] = "a random mod",
@@ -1049,6 +1053,13 @@ return {
 					"more likely to appear",
 				},
 			},
+			b_minty_eusless = {
+				name = "Eusless Deck",
+				text = {
+					"Select up to {C:attention}#1#{} ranks to",
+					"remove from starting deck"
+				}
+			},
 			b_minty_hidden_deck = {
 				name = "???",
 				text = {
@@ -1543,6 +1554,20 @@ return {
                     "{C:attention}Held cards{} also",
                     "count in scoring",
 				},
+			},
+			sleeve_minty_eusless = {
+				name = "Eusless Sleeve",
+				text = {
+					"Select up to {C:attention}#1#{} ranks to",
+					"remove from starting deck"
+				}
+			},
+			sleeve_minty_eusless_alt = {
+				name = "Eusless Sleeve",
+				text = {
+					"Select up to {C:attention}#1#{} more ranks to",
+					"remove from starting deck"
+				}
 			},
 		},
 		["Enhanced"] = {
