@@ -608,6 +608,22 @@ SMODS.current_mod.set_debuff = function(card)
     end
 end
 
+--[[ --Neat exercise but I don't actually have anything to use this for
+SMODS.current_mod.custom_card_areas = function (game)
+    local floaty_zone = CardArea(
+        3, 3,
+        G.CARD_W,
+        G.CARD_H,
+        {card_limit = 1})
+
+    game.minty_floaty_zone = floaty_zone
+
+    floaty_zone.can_highlight = function ()
+        return false
+    end
+    floaty_zone.align_cards = function () end
+end
+--]]
 
 SMODS.current_mod.calculate = function(self, context)
     if context.using_consumeable then
