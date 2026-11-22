@@ -92,7 +92,7 @@ SMODS.Back{
     apply = function (self, back)
         local sleeveexist = not not next(SMODS.find_mod("CardSleeves"))
         local fusionexist = not not next(SMODS.find_mod("FusionJokers"))
-        local focussleeve = ((G.GAME.selected_sleeve or "sleeve_casl_none") == "sleeve_minty_suitfocussleeve")
+        local focussleeve = ((G.GAME.selected_sleeve or "sleeve_casl_none") == "sleeve_minty_suitfocus")
         MINTY.event(
             function ()
                 if not (sleeveexist and fusionexist and focussleeve) then
@@ -117,7 +117,7 @@ SMODS.Back{
 
 if not not next(SMODS.find_mod("CardSleeves")) then
     CardSleeves.Sleeve{
-        key = "suitfocussleeve",
+        key = "suitfocus",
         name = "Suit Focus Sleeve",
         atlas = "sleeves",
         pos = { x=1, y=2 },

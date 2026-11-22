@@ -31,7 +31,7 @@ SMODS.Back({
 
 if not not next(SMODS.find_mod("CardSleeves")) then
     CardSleeves.Sleeve({
-        key = "treatsleeve",
+        key = "treat",
         name = "Sleeve With A Treat",
         atlas = "sleeves",
         pos = { x = 0, y = 0 },

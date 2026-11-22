@@ -1368,14 +1368,14 @@ return {
 			}
 		},
 		["Sleeve"] = {
-			["sleeve_minty_treatsleeve"] = {
+			["sleeve_minty_treat"] = {
 				["name"] = "Sleeve with a Treat",
 				["text"] = {
 					"Starts with a",
 					"full set of 13 {C:minty_3s}3s{}",
 				},
 			},
-			["sleeve_minty_treatsleeve_alt"] = {
+			["sleeve_minty_treat_alt"] = {
 				["name"] = "Sleeve with a Treat",
 				["text"] = {
 					"Starts with a full set of 13 {C:minty_3s}3s{}",
@@ -1384,7 +1384,7 @@ return {
 					"{C:green}1 in 3{} other cards change suit to {C:minty_3s}3s{}",
 				},
 			},
-			["sleeve_minty_suitfocussleeve"] = {
+			["sleeve_minty_suitfocus"] = {
 				["name"] = "Suit Focus Sleeve",
 				["text"] = {
 					"Start with an",
@@ -1392,21 +1392,21 @@ return {
 					"and {C:attention}#2#{} tarot",
 				},
 			},
-			["sleeve_minty_suitfocussleeve_alt"] = {
+			["sleeve_minty_suitfocus_alt"] = {
 				["name"] = "Suit Focus Sleeve",
 				["text"] = {
 					"Also start with",
 					"an {C:attention}eternal{} {C:attention}#1#{}",
 				},
 			},
-			["sleeve_minty_suitfocussleeve_fusionalt"] = {
+			["sleeve_minty_suitfocus_fusionalt"] = {
 				["name"] = "Suit Focus Sleeve",
 				["text"] = {
 					"Instead start with",
 					"an {C:attention}eternal{} {C:attention}#1#{}",
 				},
 			},
-			["sleeve_minty_heartsleeve"] = {
+			["sleeve_minty_heart"] = {
 				["name"] = "Sleeve of the Heart",
 				["text"] = {
 					"Start with an",
@@ -1414,21 +1414,21 @@ return {
 					"and {C:attention}The Sun{} tarot",
 				},
 			},
-			["sleeve_minty_heartsleeve_alt"] = {
+			["sleeve_minty_heart_alt"] = {
 				["name"] = "Sleeve of the Heart",
 				["text"] = {
 					"Also start with",
 					"an {C:attention}eternal{} {C:hearts}Bloodstone{}",
 				},
 			},
-			["sleeve_minty_heartsleeve_fusionalt"] = {
+			["sleeve_minty_heart_fusionalt"] = {
 				["name"] = "Sleeve of the Heart",
 				["text"] = {
 					"Instead start with an",
 					"{C:attention}eternal{} {C:hearts}Heart Paladin{}",
 				},
 			},
-			["sleeve_minty_diamondsleeve"] = {
+			["sleeve_minty_diamond"] = {
 				["name"] = "Sleeve of the Diamond",
 				["text"] = {
 					"Start with an",
@@ -1436,21 +1436,21 @@ return {
 					"and {C:attention}The Star{} tarot",
 				},
 			},
-			["sleeve_minty_diamondsleeve_alt"] = {
+			["sleeve_minty_diamond_alt"] = {
 				["name"] = "Sleeve of the Diamond",
 				["text"] = {
 					"Also start with",
 					"an {C:attention}eternal{} {C:diamonds}Rough Gem{}",
 				},
 			},
-			["sleeve_minty_diamondsleeve_fusionalt"] = {
+			["sleeve_minty_diamond_fusionalt"] = {
 				["name"] = "Sleeve of the Diamond",
 				["text"] = {
 					"Instead start with an",
 					"{C:attention}eternal{} {C:diamonds}Diamond Bard{}",
 				},
 			},
-			["sleeve_minty_clubssleeve"] = {
+			["sleeve_minty_clubs"] = {
 				["name"] = "Sleeve of the Club",
 				["text"] = {
 					"Start with an",
@@ -1458,21 +1458,21 @@ return {
 					"and {C:attention}The Moon{} tarot",
 				},
 			},
-			["sleeve_minty_clubssleeve_alt"] = {
+			["sleeve_minty_clubs_alt"] = {
 				["name"] = "Sleeve of the Club",
 				["text"] = {
 					"Also start with",
 					"an {C:attention}eternal{} {C:clubs}Onyx Agate{}",
 				},
 			},
-			["sleeve_minty_clubssleeve_fusionalt"] = {
+			["sleeve_minty_clubs_fusionalt"] = {
 				["name"] = "Sleeve of the Club",
 				["text"] = {
 					"Instead start with an",
 					"{C:attention}eternal{} {C:clubs}Club Wizard{}",
 				},
 			},
-			["sleeve_minty_spadessleeve"] = {
+			["sleeve_minty_spades"] = {
 				["name"] = "Sleeve of the Spade",
 				["text"] = {
 					"Start with an",
@@ -1480,21 +1480,21 @@ return {
 					"and {C:attention}The World{} tarot",
 				},
 			},
-			["sleeve_minty_spadessleeve_alt"] = {
+			["sleeve_minty_spades_alt"] = {
 				["name"] = "Sleeve of the Spade",
 				["text"] = {
 					"Also start with",
 					"an {C:attention}eternal{} {C:spades}Arrowhead{}",
 				},
 			},
-			["sleeve_minty_spadessleeve_fusionalt"] = {
+			["sleeve_minty_spades_fusionalt"] = {
 				["name"] = "Sleeve of the Spade",
 				["text"] = {
 					"Instead start with an",
 					"{C:attention}eternal{} {C:spades}Spade Archer{}",
 				},
 			},
-			["sleeve_minty_3suitsleeve"] = {
+			["sleeve_minty_3suit"] = {
 				["name"] = "Sleeve of the 3",
 				["text"] = {
 					"Start with an",
@@ -1502,14 +1502,14 @@ return {
 					"and {C:attention}The Cat{} tarot",
 				},
 			},
-			["sleeve_minty_3suitsleeve_alt"] = {
+			["sleeve_minty_3suit_alt"] = {
 				["name"] = "Sleeve of the 3",
 				["text"] = {
 					"Also start with",
 					"an {C:attention}eternal{} {C:minty_3s}Fossilized Claw{}",
 				},
 			},
-			["sleeve_minty_3suitsleeve_fusionalt"] = {
+			["sleeve_minty_3suit_fusionalt"] = {
 				["name"] = "Sleeve of the 3",
 				["text"] = {
 					"Instead start with",
@@ -1530,14 +1530,14 @@ return {
 					"more likely to appear",
 				},
 			},
-			["sleeve_minty_drippysleeve"] = {
+			["sleeve_minty_drippy"] = {
 				["name"] = "Drippy Sleeve",
 				["text"] = {
                     "Every {C:attention}played card{}",
                     "counts in scoring",
 				},
 			},
-			["sleeve_minty_drippysleeve_alt"] = {
+			["sleeve_minty_drippy_alt"] = {
 				["name"] = "Drippy Sleeve",
 				["text"] = {
                     "{C:attention}Held cards{} also",

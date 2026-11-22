@@ -40,8 +40,8 @@ SMODS.Back({
     apply = function()
         local sleeveexist = not not next(SMODS.find_mod("CardSleeves"))
         local fusionexist = not not next(SMODS.find_mod("FusionJokers"))
-        local clubssleeve = ((G.GAME.selected_sleeve or "sleeve_casl_none") == "sleeve_minty_clubssleeve")
-        if not (sleeveexist and fusionexist and clubssleeve) then
+        local clubs = ((G.GAME.selected_sleeve or "sleeve_casl_none") == "sleeve_minty_clubs")
+        if not (sleeveexist and fusionexist and clubs) then
             G.E_MANAGER:add_event(Event({
                 func = function()
                     local card = SMODS.create_card({
@@ -74,7 +74,7 @@ SMODS.Back({
 
 if not not next(SMODS.find_mod("CardSleeves")) then
     CardSleeves.Sleeve({
-        key = "clubssleeve",
+        key = "clubs",
         name = "Sleeve of the Club",
         atlas = "sleeves",
         pos = { x = 2, y = 1 },

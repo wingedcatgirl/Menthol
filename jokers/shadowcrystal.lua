@@ -58,7 +58,7 @@ SMODS.Joker {
     end,
     in_pool = function (self, args)
         local deck = (CardSleeves and CardSleeves.Sleeve.get_current_deck_key() == "b_minty_suitfocus")
-        local sleeve = G.GAME.selected_sleeve == "sleeve_minty_suitfocussleeve"
+        local sleeve = G.GAME.selected_sleeve == "sleeve_minty_suitfocus"
         local fused = not not next(SMODS.find_mod("FusionJokers")) and FusionJokers.fusionconfig.block_components and not not next(SMODS.find_card("j_minty_superboss"))
         return (deck or sleeve) and not fused
     end,

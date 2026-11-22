@@ -40,8 +40,8 @@ SMODS.Back({
     apply = function()
         local sleeveexist = not not next(SMODS.find_mod("CardSleeves"))
         local fusionexist = not not next(SMODS.find_mod("FusionJokers"))
-        local heartsleeve = ((G.GAME.selected_sleeve or "sleeve_casl_none") == "sleeve_minty_heartsleeve")
-        if not (sleeveexist and fusionexist and heartsleeve) then
+        local heart = ((G.GAME.selected_sleeve or "sleeve_casl_none") == "sleeve_minty_heart")
+        if not (sleeveexist and fusionexist and heart) then
             --sendDebugMessage('[Minty] Heart Deck creating Lusty')
             G.E_MANAGER:add_event(Event({
                 func = function()
@@ -75,7 +75,7 @@ SMODS.Back({
 
 if not not next(SMODS.find_mod("CardSleeves")) then
     CardSleeves.Sleeve({
-        key = "heartsleeve",
+        key = "heart",
         name = "Sleeve of the Heart",
         atlas = "sleeves",
         pos = { x = 0, y = 1 },
