@@ -44,7 +44,7 @@ SMODS.Joker {
             local foodjokers = {}
             local jokerpos = {}
             for i,v in ipairs(G.jokers.cards) do
-                if (v:has_attribute("food") or (v.config.center.pools or {}).Food) and not SMODS.is_eternal(G.jokers.cards[i], card) then --Food should always be eternal-incompatible anyway but roll with it if it somehow happens
+                if (v:has_attribute("food") or (v.config.center.pools or {}).Food) and not SMODS.is_eternal(v, card) then --Food should always be eternal-incompatible anyway but roll with it if it somehow happens
                     --MINTY.say("Found compatible Joker in slot #"..tostring(i))
                     foodjokers[#foodjokers+1] = v
                     jokerpos[#foodjokers] = i
