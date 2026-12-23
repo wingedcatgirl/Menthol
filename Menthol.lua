@@ -47,17 +47,6 @@ SMODS.current_mod.optional_features = {
     },
 }
 
-SMODS.ObjectType({ --Kity pool (Legendary and otherwise)
-    key = "kity",
-    default = "j_lucky_cat",
-	cards = {
-        ["j_lucky_cat"] = true,
-        ["j_pl_black_cat"] = true,
-        ["j_neat_tabbycat"] = true,
-        ["j_ortalab_black_cat"] = true,
-    },
-})
-
 SMODS.ConsumableType{
     key = "minty_treat",
     default = "c_minty_funnel_cake",
