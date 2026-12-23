@@ -1,3 +1,5 @@
+Spoilers are encoded in [ROT13](https://rot13.com/).
+
 ## Jokers
 - (add) /\/cat.exe --prism
 - (add) Lazarus Machine
@@ -11,7 +13,8 @@
 - (change) Face rank always counts as a face card, regardless of all other conditions
 - (change) Three Cats and Wild Support interact more elegantly with probability modification
 - (change) The Scoundrel now states explicitly that it can't respond to lucky hits on retrigger
-- (remove) Dummied out Pessimist (too powerful) and Fate (was already too narrow _before_ removing Pessimist)
+- (fix) Calico on the Counter can use SMODS features now
+- (remove) Dummied out Pessimist (too powerful) and Fate (too narrow)
 
 ## Enhancements
 - (change) Garbled: Description now has random wiggly text
@@ -27,6 +30,7 @@
 - (add) Prism Cobalt Card
 - (add) Headband Tarot Card
 - (change) Redrew 6 Years and The Wand spectrals
+- (change) (spoiler) Gur Ovgm znl fhzzba n abezny Wbxre jvgu n Png Rnef fgvpxre
 
 ## Vouchers
 - (add) Buoyancy and Treading Water
@@ -35,6 +39,9 @@
 ## Blinds
 - (add) The Clowder
 - (add) An Absence
+
+## Decks (and sleeves)
+- (add) Eusless deck
 
 ## Stakes
 - (change) Removed old Irrigo stake effect. All stakes from Void to Tungsten (skipping Sky) have had their effect bumped down to the previous stake.
