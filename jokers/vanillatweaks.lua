@@ -121,16 +121,25 @@ if not SMODS.find_mod("UnStable")[1] then --UnStable tweaks all these for its ow
     }, true)
 end
 
-function Card:is_numbercard(bypass_debuff)
-    if self.debuff and not bypass_debuff then return false end
-    if SMODS.has_no_rank(self) then return false end
-    local id = self:get_id()
-    local face = self:is_face()
-    if face then return false end
-    local rank = SMODS.Ranks[self.base.value]
-    if rank.number then return true end
-    --if id == (SMODS.Ranks.minty_no or {}).id then return false end
-    if id > 0 then return true end 
+if Card.is_numbercard then
+    local isnum = Card.is_numbercard
+    function Card:is_numbercard(bypass_debuff)
+        if not self:is_face() and not SMODS.has_no_rank(self) then return true end
+        --if id == (SMODS.Ranks.minty_no or {}).id then return false end
+        return isnum(self, bypass_debuff)
+    end
+else
+    function Card:is_numbercard(bypass_debuff)
+        if self.debuff and not bypass_debuff then return false end
+        if SMODS.has_no_rank(self) then return false end
+        local id = self:get_id()
+        local face = self:is_face()
+        if face then return false end
+        local rank = SMODS.Ranks[self.base.value]
+        if rank.number then return true end
+        --if id == (SMODS.Ranks.minty_no or {}).id then return false end
+        if id > 0 then return true end 
+    end
 end
 
 function Card:is_odd(bypass_debuff) --Todo, consider checking for any "this suit counts as a number" thingies?
