@@ -78,7 +78,7 @@ SMODS.Joker {
         if context.stay_flipped and not context.blueprint then
             if context.to_area == G.hand then
                 --1 in 5 base chance of toggling Calico's debuff
-                if context.other_card.ability.calico_debuffed or SMODS.pseudorandom_probability(card, "minty_finity_calico_debuff", card.ability.extra.base_luck, card.ability.extra.base_odds, "minty_finity_calico_debuff") then
+                if SMODS.pseudorandom_probability(card, "minty_finity_calico_debuff", card.ability.extra.base_luck, card.ability.extra.base_odds, "minty_finity_calico_debuff") then
                     context.other_card.ability.calico_debuffed = not context.other_card.ability.calico_debuffed
                     SMODS.debuff_card(context.other_card, context.other_card.ability.calico_debuffed, "minty_finity_calico_debuff")
                 end
@@ -109,13 +109,13 @@ SMODS.Joker {
             }
         end
 
-        if context.individual and context.cardarea == G.play and context.other_card.facing == "back" then
+        if (context.individual or context.debuffed_individual) and context.cardarea == G.play and context.other_card.facing == "back" then
             return {
                 mult = card.ability.extra.flipped_mult
             }
         end
 
-        if context.minty_score_debuffed_card and context.other_card and context.other_card.debuff then
+        if context.debuffed_individual then
             return {
                 xmult = card.ability.extra.debuffed_xmult
             }
