@@ -1,5 +1,3 @@
-local ortalab = SMODS.find_mod("ortalab")[1]
-
 SMODS.Joker {
     key = "lune",
     name = "Lune",
@@ -35,7 +33,7 @@ SMODS.Joker {
     },
     
     locked_loc_vars = function (self, info_queue, card)
-        if not (ortalab or MINTY.config.dev_mode or G.GAME.minty_crossover) then
+        if not MINTY.can_crossover("ortalab") then --iirc this doesn't actually work, todo check that
             return {
                 key = "minty_joker_unavailable",
                 vars = {
@@ -51,7 +49,7 @@ SMODS.Joker {
     end,
     --]]
     loc_vars = function(self, info_queue, card)
-        if MINTY.in_collection(card) and not (ortalab or MINTY.config.dev_mode or G.GAME.minty_crossover) then
+        if MINTY.in_collection(card) and not MINTY.can_crossover("ortalab") then
             info_queue[#info_queue+1] = { set = "Other", key = "minty_disabled_object_requirement", specific_vars = { "Mod", "Ortalab" } }
         end
         local key = self.key
@@ -65,7 +63,7 @@ SMODS.Joker {
         }
     end,
     in_pool = function (self, args)
-        return ((not not ortalab) or MINTY.config.dev_mode or G.GAME.minty_crossover)
+        return MINTY.can_crossover("ortalab")
     end,
     calculate = function(self, card, context)
         if context.mod_probability and not context.blueprint then

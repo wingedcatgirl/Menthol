@@ -3,6 +3,9 @@ local plastic_stickmult = (PB_UTIL and PB_UTIL.calculate_stick_xMult) or functio
     local xMult_per = card.ability.extra.xMult or 1
     local xMult_if = card.ability.extra.unhidden_xmult
     local sticks = SMODS.find_card("j_minty_plastic_stick") --Assuming no other mod allows PB sticks to exist without PB :v
+    for i,v in ipairs(sticks) do
+        if v == card then table.remove(sticks, i) break end
+    end
     local hidden = not (G.GAME.starting_params.start_with_3s or G.GAME.starting_params.minty_three_lock == 1)
 
     if #sticks > 0 then
@@ -49,7 +52,7 @@ SMODS.Joker {
         ["Paperback"] = true, --Increase freqency when playing with Paper Deck
     },
     loc_vars = function(self, info_queue, card)
-        if MINTY.in_collection(card) and not (pb or MINTY.config.dev_mode or G.GAME.minty_crossover) then
+        if MINTY.in_collection(card) and not MINTY.can_crossover("paperback") then
             info_queue[#info_queue+1] = { set = "Other", key = "minty_disabled_object_requirement", specific_vars = { "Mod", "Paperback" } }
         end
         local key = self.key
@@ -67,7 +70,7 @@ SMODS.Joker {
     end,
 
     in_pool = function(self, args)
-        if not (pb or MINTY.config.dev_mode or G.GAME.minty_crossover) then return false end
+        if not MINTY.can_crossover("paperback") then return false end
         if pb and G.GAME.pool_flags.churu_treat_eaten then --The normal gimmick only works if other sticks can spawn, so if they can't...
             return false
         end
@@ -193,13 +196,13 @@ SMODS.Joker {
         ["Paperback"] = true, --Increase freqency when playing with Paper Deck. if sticks can spawn which i don't think pb ever actually turns on lol
     },
     in_pool = function (self, args)
-        if not (pb or MINTY.config.dev_mode or G.GAME.minty_crossover) then return false end
+        if not MINTY.can_crossover("paperback") then return false end
         if not G.GAME.pool_flags.churu_treat_eaten then return false end
         return G.GAME.pool_flags.sticks_can_spawn
     end,
 
     loc_vars = function(self, info_queue, card)
-        if MINTY.in_collection(card) and not (pb or MINTY.config.dev_mode or G.GAME.minty_crossover) then
+        if MINTY.in_collection(card) and not MINTY.can_crossover("paperback") then
             info_queue[#info_queue+1] = { set = "Other", key = "minty_disabled_object_requirement", specific_vars = { "Mod", "Paperback" } }
         end
         local key = self.key

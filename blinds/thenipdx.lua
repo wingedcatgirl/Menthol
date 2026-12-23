@@ -1,5 +1,3 @@
-local mf = SMODS.find_mod("MoreFluff")[1]
-
 SMODS.Blind {
     key = "thenipdx",
     dollars = 5,
@@ -13,7 +11,7 @@ SMODS.Blind {
         "debuff", "suit", "rank", "minty_3s", "three"
     },
     in_pool = function (self)
-        if not (mf or MINTY.config.dev_mode or G.GAME.minty_crossover) then return false end
+        if not MINTY.can_crossover("MoreFluff") then return false end
         if G.GAME.round_resets.ante < 9 then return false end
         return true
     end,

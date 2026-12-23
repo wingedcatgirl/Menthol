@@ -1,5 +1,3 @@
-local ortalab = next(SMODS.find_mod("ortalab"))
-
 SMODS.Joker {
     key = "sabertooth",
     name = "Saber Tooth",
@@ -35,7 +33,7 @@ SMODS.Joker {
         "chance", "xmult", "minty_3s", "suit", "rank"
     },
     loc_vars = function(self, info_queue, card)
-        if MINTY.in_collection(card) and not (ortalab or MINTY.config.dev_mode or G.GAME.minty_crossover) then
+        if MINTY.in_collection(card) and not MINTY.can_crossover("ortalab") then
             info_queue[#info_queue+1] = { set = "Other", key = "minty_disabled_object_requirement", specific_vars = { "Mod", "Ortalab" } }
         end
         local key = self.key
@@ -53,7 +51,7 @@ SMODS.Joker {
         }
     end,
     in_pool = function(self, args)
-        return (ortalab or MINTY.config.dev_mode or G.GAME.minty_crossover) and MINTY.threeSuit_in_pool()
+        return MINTY.can_crossover("ortalab") and MINTY.threeSuit_in_pool()
     end,
     calculate = function(self, card, context)
         if context.forcetrigger then

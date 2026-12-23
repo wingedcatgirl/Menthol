@@ -1,7 +1,4 @@
 local finity = SMODS.find_mod("finity")[1]
-local function crossover()
-    return G.GAME.minty_crossover
-end
 local rarity = finity and "finity_showdown" or 4
 
 SMODS.Joker {
@@ -48,7 +45,7 @@ SMODS.Joker {
         local key = self.key
         local luck, odds = SMODS.get_probability_vars(card, card.ability.extra.base_luck, card.ability.extra.base_odds, "minty_finity_calico_desc", false)
         local main_end = MINTY.flavorize(self.key)
-        if not (finity or crossover()) then
+        if MINTY.can_crossover("finity") then
             info_queue[#info_queue+1] = { set = "Other", key = "minty_disabled_object_requirement", specific_vars = { "Mod", "Finity" } }
         end
         return {
@@ -65,7 +62,7 @@ SMODS.Joker {
     in_pool = function (self, args)
         local calico_defeated = G.GAME.blinds_defeated_list and G.GAME.blinds_defeated_list.bl_minty_calico_counter
 
-        return not not finity or (crossover() and calico_defeated)
+        return MINTY.can_crossover("finity", not calico_defeated)
     end,
     calculate = function(self, card, context)
         if context.forcetrigger then

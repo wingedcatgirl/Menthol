@@ -567,12 +567,13 @@ end
 
 ---Can this cross-mod card appear
 ---@param mod_id string ID of the mod to check
----@param strict boolean Set `true` to ignore Menthol's allow-crossover config
+---@param strict boolean? Set `true` for cards that need the other mod loaded to function
+---@param dev_override boolean? Set `true` to allow dev mode to force this card into existence
 ---@return boolean
-function MINTY.can_crossover(mod_id, strict)
+function MINTY.can_crossover(mod_id, strict, dev_override)
     if next(SMODS.find_mod(mod_id)) then return true end
 
-    return not strict and ((G.STAGE == G.STAGES.RUN and G.GAME.minty_crossover) or MINTY.config.include_crossover)
+    return not strict and ((dev_override and MINTY.config.dev_mode) or ((G.STAGE == G.STAGES.RUN and G.GAME.minty_crossover) or MINTY.config.include_crossover))
 end
 
 function SMODS.current_mod.reset_game_globals(init)

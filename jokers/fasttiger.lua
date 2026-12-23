@@ -24,7 +24,7 @@ SMODS.Joker {
     set_card_type_badge = set_card_type_badge,
     unlocked = true,
     discovered = false,
-    no_collection = function (self)
+    no_collection = function (self, args)
         return not self.discovered
     end,
     eternal_compat = true,
