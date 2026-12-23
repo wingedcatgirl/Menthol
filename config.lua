@@ -13,5 +13,6 @@ return {
     ["suppress_trace"] = false,
     ["ticking_splines"] = not nomotion,
     ["test_button"] = false,
-    no_dumbass_shit = false
+    no_dumbass_shit = false,
+    last_played_version = "0"
 }

@@ -26,7 +26,7 @@ Planned features:
 
 ## Installation Instructions
 1. Install [Lovely](https://github.com/ethangreen-dev/lovely-injector), if you haven't already.
-2. Install [Steamodded](https://github.com/Steamodded/smods), if you haven't already. The required version for this branch is [26.1002.0](https://github.com/Steamodded/smods/releases/tag/26.1002.0)
+2. Install [Steamodded](https://github.com/Steamodded/smods), if you haven't already. The required version for this branch is [26.1223.0](https://github.com/Steamodded/smods/releases/tag/26.1223.0)
 3. Because this is the `next` branch, you most likely want [the latest commit](https://github.com/wingedcatgirl/Menthol/archive/refs/heads/next.zip).
 4. Inside the zip file is the mod code in a folder, `Menthol`. Put that folder in your Mods folder. The file structure should look like `Mods/Menthol/Menthol.json`. In particular, there should _not_ be a second `Menthol` folder nested inside the first one. (You might prefer to remove the version number suffix from the folder name; it doesn't actually matter.)
 5. Have a little 3 as a treat! :3
@@ -46,7 +46,7 @@ Planned features:
 - Ticking cards: Certain cards tick. Click this button to turn that off if it annoys you. Inherits default value from your reduced motion option. Er, the opposite of it, I guess (reduced motion = no ticking cards)
 - 3 lock: Whether the 3 suit and related content can appear in a run; "Unlocked" means it's available from the start, "Locked" means it requires using The Cat tarot or playing a Spectrum hand[^1], "Sealed" means it never appears unless a deck specifically enables it. Default "Locked".
 - Disable bad jokes: Some items are just me being kind of salty, and they don't make much long-term game sense as a result. Click this when the joke gets old and you don't want to see it anymore. Default false.
-- Dev Mode: Reveals some stuff that isn't 100%. Maybe you can fiddle with it and see how to fix whatever it was disabled for. Also forces crossover content on. Default false on release versions, true on dev commits.
+- Dev Mode: Reveals some stuff that isn't 100%. Maybe you can fiddle with it and see how to fix whatever it was disabled for. Also forces some crossover content on. Default false on release versions, true on dev commits, and resets every update.
    - Suppress trace messages: Default false; stops `TRACE`-level console messages even if Dev Mode is on.
 
 ## Recommended additional mods:
