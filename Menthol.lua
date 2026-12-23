@@ -58,24 +58,6 @@ SMODS.ObjectType({ --Kity pool (Legendary and otherwise)
     },
 })
 
-if not SMODS.ObjectType.Food then
-    SMODS.ObjectType({
-        key = "Food",
-        default = "j_popcorn",
-        cards = {
-            ["j_gros_michel"] = true,
-            ["j_egg"] = true,
-            ["j_ice_cream"] = true,
-            ["j_cavendish"] = true,
-            ["j_turtle_bean"] = true,
-            ["j_diet_cola"] = true,
-            ["j_popcorn"] = true,
-            ["j_ramen"] = true,
-            ["j_selzer"] = true,
-        },
-    })
-end
-
 SMODS.ConsumableType{
     key = "minty_treat",
     default = "c_minty_funnel_cake",
