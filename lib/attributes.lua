@@ -56,15 +56,35 @@ SMODS.Attribute{ --Objects which care about the "Rock Card" classification
     key = "minty_rocks"
 }
 
+local rock_keys = {
+    "m_stone"
+}
+local crossmod_rocks = {
+    aikoyorisshenanigans = {
+        "m_akyrs_brick_card"
+    },
+    artbox = {
+        "m_artb_marble"
+    },
+    MoreFluff = {
+        "m_mf_gemstone"
+    },
+    ortalab = {
+        "m_ortalab_ore"
+    }
+}
+
+for id,mod in pairs(crossmod_rocks) do
+    if next(SMODS.find_mod(id)) then
+        for ii,vv in ipairs(mod) do
+            rock_keys[#rock_keys+1] = vv
+        end
+    end
+end
+
 SMODS.Attribute{ --Enhancements which *are* rock cards
     key = "minty_rock_card",
-    keys = {
-        "m_stone",
-        "m_akyrs_brick_card",
-        "m_artb_marble",
-        "m_mf_gemstone",
-        "m_ortalab_ore",
-    }
+    keys = rock_keys
 }
 
 SMODS.Attribute{ --Cards which modify how many cards you physically can play (not by debuffing hand)

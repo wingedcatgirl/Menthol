@@ -10,6 +10,12 @@ SMODS.Rarity{
 	default_weight = 0,
 }
 
+SMODS.Rarity{
+    key = "unavailable",
+    badge_colour = G.C.RED,
+    default_weight = 0
+}
+
 --[[
 SMODS.Rarity{
 	key = "mythic",

@@ -29,6 +29,7 @@ return {
 			k_minty_bouyant = "Buoyant!",
 			k_minty_technically_applies_white_stake = "... {s:0.4}technically...",
 			k_minty_selections = "Selections",
+			k_minty_sneaky_el = "Sneaky...",
 
 			--Option text
 			option_minty_flavor = "Flavor text",
@@ -65,6 +66,7 @@ return {
 			["k_minty_challenge"] = "Challenge",
 			["k_minty_special"] = "Special",
 			k_minty_mythic = "Mythic Rare",
+			k_minty_unavailable = "UNAVAILABLE",
 			["k_minty_hands"] = "hands per round",
 			["k_minty_size"] = "hand size",
 			["k_minty_discards"] = "discards per round",
@@ -130,9 +132,11 @@ return {
 			minty_pirated = "Pirated",
 			minty_cat_ears = "Cat Ears",
 			minty_ethereal = "Ethereal",
+			minty_suggested = "Suggested",
 			["k_minty_challenge"] = "Challenge",
 			["k_minty_special"] = "Special",
 			k_minty_mythic = "Mythic Rare",
+			k_minty_unavailable = "UNAVAILABLE",
 			minty_drained = "Drained",
 		},
 		["challenge_names"] = {
@@ -905,7 +909,31 @@ return {
 				text = {
 					"{C:attention}Unscored{}, {C:red}discarded{}, and",
 					"{C:attention}held in hand{} cards all count",
-					"as each other"
+					"as {C:attention}unscored{}, {C:red}discarded{},",
+					"and {C:attention}held in hand{}"
+				},
+			},
+			j_minty_voice = {
+				name = "A voice...",
+				text = {
+					"Suggests a card",
+					"{C:mult}+#1#{} Mult before scoring",
+					"if that card is played"
+				},
+			},
+			j_minty_voice_unbound = {
+				name = "Voice of the Unbound",
+				text = {
+					"Suggests a card",
+					"{X:mult,C:white}X#1#{} Mult when",
+					"scoring or playing that card"
+				}
+			},
+			j_minty_grilled_cheese = {
+				name = "Grilled Cheese",
+				text = {
+					"After the next {C:red}#1#{} hands,",
+					"{X:xblindsize,C:white}-#2#%{} Blind size"
 				},
 			},
 			--HEY FUTURE MINTY, PUT NEW JOKERS ⬆️HERE⬆️ :P 
@@ -2094,6 +2122,13 @@ return {
 					"end of round"
 				}
 			},
+			minty_suggested = {
+				name = "Suggested",
+				text = {
+					"Someone thinks you should",
+					"play {C:attention}this{} card..."
+				}
+			},
 			["gemslot_catseye"] = {
 				["name"] = "Cat's Eye",
 				["text"] = {
@@ -2802,6 +2837,29 @@ return {
 			j_minty_sleight = {
 				text = {
 					"{C:inactive,s:0.8}Is this your card?{}",
+				},
+			},
+			j_minty_voice = {
+				text = {
+					"{C:inactive,s:0.8}What if you...",
+				},
+			},
+			j_minty_voice_alt = {
+				text = {
+					"{C:inactive,s:0.8}(Is there more to her?)",
+				},
+			},
+			j_minty_voice_unbound = {
+				text = {
+					"{C:inactive,s:0.8}Slay the whatnow?",
+					"{C:inactive,s:0.8}Ohhh, Guilty was doing a reference.",
+					"{C:inactive,s:0.8}That explains why everyone",
+					"{C:inactive,s:0.8}immediately went along with it."
+				},
+			},
+			j_minty_grilled_cheese = {
+				text = {
+					"{C:inactive,s:0.8}Healthier than fried cheese{}",
 				},
 			},
 			--HEY FUTURE MINTY, PUT NEW FLAVOR TEXT ⬆️HERE⬆️ :P 

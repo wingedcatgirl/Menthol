@@ -1,5 +1,6 @@
 SMODS.Sticker{
     key = "ethereal",
+    badge_colour = HEX("CA7CA7"),
     should_apply = function (self, card, center, area, bypass_roll)
         return bypass_roll
     end,

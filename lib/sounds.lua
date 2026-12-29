@@ -63,6 +63,16 @@ SMODS.Sound{ --https://freesound.org/people/SGAK/sounds/467762/ Could use a bett
     path = "lion roar.wav"
 }
 
+SMODS.Sound{
+    key = "target",
+    path = "OW_PR_LockOn.wav"
+}
+
+SMODS.Sound{
+    key = "target_confirmed",
+    path = "LogUpdated_001.wav"
+}
+
 for i=1,4 do
     SMODS.Sound{
         key = "drain"..i,

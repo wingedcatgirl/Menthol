@@ -106,8 +106,10 @@ local files = {
         { name = "bucket" },
         { name = "chocobar" },
         { name = "duckhat" },
-        { name = "bonkdice",  },
+        { name = "bonkdice", },
         { name = "optimist" },
+        { name = "voice" },
+        { name = "grilledcheese" },
         --{ name = "ascetic" }, --Disabled til we replay Ortalab again
         { name = "churu",  },
         { name = "flexweirdo" },
@@ -159,6 +161,8 @@ local files = {
         { name = "wettiger", mods = { {id = "FusionJokers"}, {id = "Tsunami"} } },
         { name = "shakegun", mods = { {id = "FusionJokers"}, {id = "Tsunami"} } },
         --{ name = "ninethlion", mods = { {id = "FusionJokers"} }, dev = true },
+        --Various forms of evolved Jokers
+        { name = "unbound" }, --Unbound, for neonmod
         --Special Jokers
         { name = "theecho", mods = { { id = "ChDp" } } },
         --Showdown Jokers (become Legendary if Finity is not active)
@@ -239,6 +243,7 @@ local files = {
         { name = "pirated" },
         { name = "catears" },
         { name = "ethereal" },
+        { name = "suggested" },
     } },
     { name = "backs", contents = {
         { name = "treat" },

@@ -241,7 +241,7 @@ end
 MINTY.rocklist = function()
     MINTY.rocks = MINTY.rocks or {}
     MINTY.rockbag = {}
-    for i,v in ipairs(SMODS.get_attribute_pool("minty_rock_card")) do
+    for i,v in ipairs(MINTY.get_clean_attribute_pool("minty_rock_card")) do
         MINTY.rockbag[#MINTY.rockbag+1] = v
         MINTY.rocks[v] = true
     end
@@ -305,6 +305,21 @@ function MINTY.enhancement_list(table, name)
         set = 'Other',
         key = key,
     }
+end
+
+---Because I don't know if this is intentional.
+---@param attribute string
+---@return string[]
+function MINTY.get_clean_attribute_pool(attribute)
+    local keys = SMODS.get_attribute_pool(attribute)
+    local ret = {}
+    for i,v in ipairs(keys) do
+        if G.P_CENTERS[v] then
+            ret[#ret+1] = v
+        end
+    end
+
+    return ret
 end
 
 ---... from target areas, excluding self

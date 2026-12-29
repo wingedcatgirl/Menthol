@@ -28,7 +28,7 @@ SMODS.Joker {
 	loc_vars = function(self, info_queue, card)
         local key = self.key
         local main_end = MINTY.flavorize(self.key)
-		info_queue[#info_queue+1] = MINTY.enhancement_list(MINTY.bag_to_map(SMODS.get_attribute_pool("minty_rock_card")), "rock")
+		info_queue[#info_queue+1] = MINTY.enhancement_list(MINTY.bag_to_map(MINTY.get_clean_attribute_pool("minty_rock_card")), "rock")
 		info_queue[#info_queue + 1] = { set = "Other", key = "minty_cement_seal", specific_vars = { self.config.seal.extra.chips } }
 		return {
             key = key,
